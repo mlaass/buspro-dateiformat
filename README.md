@@ -3,6 +3,11 @@
 **Nicht mit der BusPro AG verbunden.** BusPro, Banana, CashCtrl und bexio sind Marken ihrer Inhaber und werden nur zur
 Beschreibung der Kompatibilität genannt.
 
+**Kontenplan und Adressen gleich im Browser umwandeln:** der kostenlose Konverter unter
+[wechselkit.netlify.app/konverter.html](https://wechselkit.netlify.app/konverter.html?utm_source=github-own&utm_medium=content&utm_campaign=007-buspro-exit)
+liest die `*.DAT`-Dateien direkt im Browser (nichts wird hochgeladen) und gibt Importdateien für Banana, CashCtrl und bexio aus.
+Der Quellcode dazu liegt in [mlaass/buspro-export](https://github.com/mlaass/buspro-export).
+
 Wer von der Buchhaltung BusPro auf ein anderes Programm wechselt, hat seine Daten in einem Ordner voller `*.DAT`-Dateien
 liegen, für die es keine offene Beschreibung gibt. Diese Seite hält fest, was wir über das Format herausgefunden haben, und
 enthält ein kleines Python-Skript, das Kontenplan, Kontengruppen und Adressen nur lesend als CSV ausgibt.
